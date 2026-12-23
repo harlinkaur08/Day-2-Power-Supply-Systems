@@ -1,0 +1,34 @@
+DAY 2 – TASK 1
+LAPTOP POWER PROFILE
+
+Clinic Name: Dr. Patel's Dental Clinic
+Location: Satellite, Ahmedabad
+
+1. LAPTOP DETAILS
+Brand: Dell
+Model: Dell G15 5511
+
+2. CHARGER DETAILS
+Input Voltage: 100–240V AC
+Input Current: 2.34A
+Output Voltage: 19.5V DC
+Output Current: 9.23A
+
+3. CHARGER WATTAGE
+Wattage = Volts × Amps
+= 19.5 × 9.23
+= 180 Watts
+
+4. BATTERY DETAILS
+Design Capacity: 54891 mWh
+Full Charge Capacity: 26961 mWh
+
+5. BATTERY WEAR
+Wear % = (Design Capacity - Full Charge Capacity)
+          / Design Capacity × 100
+
+= (54891 - 26961) / 54891 × 100
+= 50.88%
+
+Conclusion:
+The laptop battery has approximately 50.88% wear.

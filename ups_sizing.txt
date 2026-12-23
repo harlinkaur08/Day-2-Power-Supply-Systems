@@ -1,0 +1,21 @@
+DAY 2 – TASK 4
+UPS SIZING
+
+1. Laptop Charger: 180W
+2. Wi-Fi Router: 36W
+3. Monitor: Not required (using laptop).
+
+Total Power = 180 + 36
+            = 216W
+
+VA = 216 / 0.6
+   = 360VA
+
+Adding 25% Headroom:
+360 + 90 = 450VA
+
+Selected UPS Size: 600VA
+
+Conclusion:
+A 600VA UPS is selected for the
+laptop and Wi-Fi router.
